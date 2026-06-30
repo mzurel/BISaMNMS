@@ -1,0 +1,19 @@
+*lrs:lrslib_v.7.2_2022.3.6(64bit,lrslong.h,hybrid_arithmetic)
+Lambda1.ine
+V-representation
+begin
+***** 5 rational
+ 1  1  1  1  1 
+ 1  1 -1  1  1 
+ 1  1 -1 -1  1 
+ 1  1  1 -1  1 
+ 1  1  1  1 -1 
+ 1  1 -1  1 -1 
+ 1  1 -1 -1 -1 
+ 1  1  1 -1 -1 
+end
+*Totals: vertices=8 rays=0 bases=8 integer_vertices=8  max_vertex_depth=3
+*Dictionary Cache: max size= 4 misses= 0/7   Tree Depth= 3
+*overflow checking on lrslong arithmetic
+*lrs:lrslib_v.7.2_2022.3.6(64bit,lrslong.h,hybrid arithmetic)
+*0.001u 0.001s 3388Kb 0 flts 0 swaps 0 blks-in 8 blks-out 
